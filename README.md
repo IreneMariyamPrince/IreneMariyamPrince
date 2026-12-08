@@ -16,19 +16,34 @@ I'm a full stack software engineer with **4+ years of experience** across fronte
 
 My experience spans multi-tenant SaaS, finance and invoicing workflows, real estate platforms, CRM integrations, and automation. I enjoy connecting thoughtful interfaces with the APIs, data models, and infrastructure behind them.
 
-## GitHub activity
+## ⚡ Areas of Expertise
 
 <p align="center">
-  <a href="https://github.com/IreneMariyamPrince">
-    <img src="./assets/github-overview.svg" width="900" alt="GitHub activity overview with actual contribution, active-day, merged public pull request, and public repository counts" />
-  </a>
+  <img src="./assets/expertise-saas-architecture.svg" height="24" alt="SaaS architecture" />
+  <img src="./assets/expertise-full-stack.svg" height="24" alt="Full stack development" />
+  <img src="./assets/expertise-api-development.svg" height="24" alt="API development" />
+  <img src="./assets/expertise-crm-integration.svg" height="24" alt="CRM integration" />
+  <br />
+  <img src="./assets/expertise-python-automation.svg" height="24" alt="Python automation" />
+  <img src="./assets/expertise-deployment.svg" height="24" alt="Deployment and CI/CD" />
+  <img src="./assets/expertise-ui-engineering.svg" height="24" alt="UI engineering" />
+  <img src="./assets/expertise-mentorship.svg" height="24" alt="Technical mentorship" />
+</p>
+
+<img src="./assets/divider.svg" width="900" height="3" alt="" />
+
+## 📊 GitHub Performance
+
+<p align="center">
+  <img src="./assets/github-performance.svg" width="900" alt="My GitHub performance, including actual monthly contribution totals, public repository count, and account creation date" />
 </p>
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="900" alt="Daily contributions from the contribution calendar displayed publicly on my GitHub profile" />
+  <img src="./assets/github-stats.svg" width="49%" alt="Actual public GitHub statistics: stars, commits, authored pull requests, merged pull requests, and issues" />
+  <img src="./assets/languages.svg" width="49%" alt="Donut chart showing actual code-byte shares for languages in my owned public repositories" />
 </p>
 
-<sub>Contribution counts follow the calendar GitHub displays publicly. Merged pull requests cover publicly searchable repositories. Each graphic includes its data range and update date.</sub>
+<sub>Contributions follow my publicly displayed GitHub calendar. Stats cover public search results; commit search covers default branches. Language shares measure code bytes in owned public repositories, excluding forks and this profile repository. Charts show their update date.</sub>
 
 ## Achievements & milestones
 
@@ -82,14 +97,6 @@ REST APIs, JWT authentication, authorization, third-party integrations, Python a
 **Git · GitHub · Docker · Linux · Nginx · aaPanel · Vercel**
 
 CI/CD workflows, SSL/TLS and DNS configuration, code review, performance optimization, Agile/Scrum, and AI-assisted development with Cursor. Additional experience with Web3 API integrations and Nx monorepo concepts.
-
-## Languages across my public code
-
-<p align="center">
-  <img src="./assets/languages.svg" width="900" alt="Language distribution calculated from GitHub's actual code-byte counts in my owned public repositories" />
-</p>
-
-<sub>Percentages measure code bytes reported by GitHub across owned public repositories, excluding forks and this profile repository. Private repositories are outside this chart's scope.</sub>
 
 ## Let's connect
 

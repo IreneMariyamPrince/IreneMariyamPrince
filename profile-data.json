@@ -1,24 +1,34 @@
 {
   "username": "IreneMariyamPrince",
-  "fetchedAt": "2026-12-08T07:37:26.715Z",
+  "fetchedAt": "2026-12-08T07:49:53.053Z",
   "sources": {
     "account": "https://api.github.com/users/IreneMariyamPrince",
     "repositories": "https://api.github.com/users/IreneMariyamPrince/repos",
     "contributions": "https://github.com/users/IreneMariyamPrince/contributions",
-    "mergedPullRequests": "GitHub public issue search: author:IreneMariyamPrince is:pr is:merged",
+    "mergedPullRequests": "GitHub public issue search: author:IreneMariyamPrince is:public is:pr is:merged",
+    "publicPullRequests": "GitHub public issue search: author:IreneMariyamPrince is:public is:pr",
+    "publicIssues": "GitHub public issue search: author:IreneMariyamPrince is:public is:issue",
+    "publicCommits": "GitHub commit search: author:IreneMariyamPrince is:public (default branches)",
     "achievements": "https://github.com/IreneMariyamPrince?tab=achievements"
   },
   "account": {
     "publicRepositories": 14,
     "followers": 6,
-    "following": 1
+    "following": 1,
+    "createdAt": "2023-07-31T07:13:53Z"
+  },
+  "publicStats": {
+    "earnedStars": 0,
+    "publicCommits": 131,
+    "publicPullRequests": 51,
+    "publicIssues": 0
   },
   "mergedPublicPullRequests": 51,
   "calendar": {
     "from": "2025-12-07",
     "to": "2026-12-08",
-    "totalContributions": 2083,
-    "activeDays": 84,
+    "totalContributions": 2084,
+    "activeDays": 85,
     "days": [
       {
         "date": "2025-12-07",
@@ -1852,8 +1862,8 @@
       },
       {
         "date": "2026-12-08",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       }
     ]
   },
